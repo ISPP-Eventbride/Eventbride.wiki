@@ -1,4 +1,4 @@
-El grupo Eventbride se comprometen a escribir los mensajes de todos sus commits de la siguiente forma: **\<tipo>: \<mensaje breve> Línea en blanco \<descripción detallada>**
+El grupo Eventbride se compromete a escribir los mensajes de todos sus commits de la siguiente forma: **\<tipo>: \<mensaje breve> Línea en blanco \<descripción detallada>**
 * **\<tipo>:** Describe la categoría o tipo de cambio. Es obligatorio y define qué tipo de cambio estás haciendo.
 * **\<mensaje breve>:** Describe en una frase corta el cambio realizado. Debe ser conciso y en infinitivo.
 * **Línea en blanco**
