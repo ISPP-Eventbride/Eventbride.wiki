@@ -12,7 +12,7 @@ El grupo Eventbride se compromete a:
 ***
 
 * Asignar una prioridad **(Critical, High, Medium o Low)** a cada issue mediante el project board del repositorio.
-* Asignar un estado **(Not started, Planning, Building, Testing, Complete)** a cada issue mediante el project board del repositorio.
+* Asignar un estado **(Todo, In Progress, On Review, Done)** a cada issue mediante el project board del repositorio.
 
 ***
 
