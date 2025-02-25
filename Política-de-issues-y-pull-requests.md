@@ -1,7 +1,7 @@
 El grupo Eventbride se compromete a:
 * Crear una issue por cada **Feature**. El nombre de la misma será **"[FEATURE] Nombre de la Feature"**.
 * Crear una issue por cada **Bug** encontrado en la aplicación desplegada. El nombre de la misma será **"[BUG] Título descriptivo"**.
-* Crear una issue por cada **Petición de Cambio** que se quiera hacer en la aplicación. El nombre de la misma será **"[CHANGE] Título"**.
+* Crear una issue por cada **Petición de Cambio** que se quiera hacer en la aplicación. El nombre de la misma será **"[CHANGE] Título descriptivo"**.
 * Utilizar las plantillas proporcionadas para la creación de issues.
 
 ***
@@ -16,8 +16,8 @@ El grupo Eventbride se compromete a:
 
 ***
 
-* Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser un **Work Item**: **"Nombre de la funcionalidad (Nombre del WI)"**.
-* Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser un **Bug**: **Mismo título que la issue a la que hace referencia**.
+* Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser una **Feature**: **"Nombre de la funcionalidad"**.
+* Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser un **Bug**: **Título del Bug (BUG)**.
 * Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser una **Petición de Cambio**: **Mismo título que la issue a la que hace referencia**.
 
 Todos los mensajes, nombres y descripciones deberán estar escritos en **inglés**.
