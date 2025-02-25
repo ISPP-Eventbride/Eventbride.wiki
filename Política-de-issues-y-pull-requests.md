@@ -7,7 +7,7 @@ El grupo Eventbride se compromete a:
 ***
 
 * **Asociar cada issue a las pull requests** que integren cambios relacionados con ella.
-* **Asignar cada issue a los miembros encargados** de desarrollar el Work Iteam, Bug o Petición de Cambio a los que hagan referencia.
+* **Asignar cada issue a los miembros encargados** de desarrollar la Feature, Bug o Petición de Cambio a los que hagan referencia.
 
 ***
 
