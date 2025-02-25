@@ -16,8 +16,8 @@ El grupo Eventbride se compromete a:
 
 ***
 
-* Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser una **Feature**: **"Nombre de la funcionalidad"**.
-* Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser un **Bug**: **Título del Bug (BUG)**.
-* Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser una **Petición de Cambio**: **Mismo título que la issue a la que hace referencia**.
+* Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser una **Feature** se nombrará de la siguiente manera: **Nombre de la funcionalidad (FEATURE)**.
+* Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser un **Bug** se nombrará de la siguiente manera: **Título del Bug (BUG)**.
+* Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser una **Petición de Cambio** se nombrará de la siguiente manera: **Título de la Petición de Cambio (CHANGE)**.
 
 Todos los mensajes, nombres y descripciones deberán estar escritos en **inglés**.
