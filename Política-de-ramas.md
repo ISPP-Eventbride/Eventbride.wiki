@@ -3,7 +3,7 @@ El grupo Eventbride ha decidido seguir la siguiente política para la creación 
 
 ***
 
-* Por cada **Feature**, se creará al menos una rama con la siguiente nomenclatura: **feature/nombre-de-la-funcionalidad**.
+* Por cada **Feature**, se creará al menos una rama con la siguiente nomenclatura: **feat/nombre-de-la-funcionalidad**.
 * Por cada **Bug**, se creará al menos una rama con la siguiente nomenclatura: **bug/nombre-del-bug**. 
 * Por cada **Petición de Cambio**, se creará al menos una rama con la siguiente nomenclatura: **change/nombre-del-cambio**.
 
