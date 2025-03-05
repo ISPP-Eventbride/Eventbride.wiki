@@ -12,7 +12,7 @@ Los tipos de cambios pueden ser:
 * **refactor:** Para cambios en el código que mejoran su estructura o rendimiento, pero no cambian su funcionalidad. Ejemplo: **refactor: optimize authentication flow**
 * **test:** Para añadir o modificar pruebas (tests) en el código. Ejemplo: **test: add test for user endpoint**
 
-Estos mensajes de commits deberán ser escritos en **inglés**.
+Estos mensajes de commits deberán ser escritos preferiblemente en **inglés**, pero el **castellano** también será aceptado.
 
 **Ejemplo de commit:**
 
