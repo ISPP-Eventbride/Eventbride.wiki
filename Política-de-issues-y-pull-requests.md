@@ -20,4 +20,4 @@ El grupo Eventbride se compromete a:
 * Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser un **Bug** se nombrará de la siguiente manera: **Título del Bug (BUG)**.
 * Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser una **Petición de Cambio** se nombrará de la siguiente manera: **Título de la Petición de Cambio (CHANGE)**.
 
-Todos los mensajes, nombres y descripciones deberán estar escritos en **inglés**.
+Todos los mensajes, nombres y descripciones deberán estar escritos preferiblemente en **inglés**, pero el **castellano** también será aceptado.
