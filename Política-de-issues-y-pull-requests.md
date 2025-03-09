@@ -1,5 +1,6 @@
 El grupo Eventbride se compromete a:
-* Crear una issue por cada **Feature**. El nombre de la misma será **"[FEATURE] Nombre de la Feature"**.
+* Crear una issue por cada **Feature**. El nombre de la misma será **"[FEATURE] nombre de la Feature"**.
+* Crear una issue por cada **Documento**. El nombre de la misma será **"[DOC] nombre del documento"**.
 * Crear una issue por cada **Bug** encontrado en la aplicación desplegada. El nombre de la misma será **"[BUG] Título descriptivo"**.
 * Crear una issue por cada **Petición de Cambio** que se quiera hacer en la aplicación. El nombre de la misma será **"[CHANGE] Título descriptivo"**.
 * Utilizar las plantillas proporcionadas para la creación de issues.
@@ -7,7 +8,7 @@ El grupo Eventbride se compromete a:
 ***
 
 * **Asociar cada issue a las pull requests** que integren cambios relacionados con ella.
-* **Asignar cada issue a los miembros encargados** de desarrollar la Feature, Bug o Petición de Cambio a los que hagan referencia.
+* **Asignar cada issue a los miembros encargados** de desarrollar la Feature, Documento, Bug o Petición de Cambio a los que hagan referencia.
 
 ***
 
@@ -17,6 +18,7 @@ El grupo Eventbride se compromete a:
 ***
 
 * Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser una **Feature** se nombrará de la siguiente manera: **Descripción adicional - Nombre de la funcionalidad (FEATURE)**.
+* Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser un **Documento** se nombrará de la siguiente manera: **Título del documento (DOC)**.
 * Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser un **Bug** se nombrará de la siguiente manera: **Título del Bug (BUG)**.
 * Nombrar las pull requests que integren cambios en la rama main según la siguiente nomenclatura, en caso de ser una **Petición de Cambio** se nombrará de la siguiente manera: **Título de la Petición de Cambio (CHANGE)**.
 
