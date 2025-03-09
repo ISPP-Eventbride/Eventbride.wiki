@@ -7,7 +7,7 @@ El grupo Eventbride se compromete a escribir los mensajes de todos sus commits d
 Los tipos de cambios pueden ser:
 * **feat:** Para la implementación de una nueva funcionalidad. Ejemplo: **feat: add Google authentication**
 * **fix:** Para la corrección de errores o bugs. Ejemplo: **fix: fix user validation error**
-* **docs:** Para cambios en la documentación (README, guías, etc.). Ejemplo: **docs: update usage guide**
+* **doc:** Para cambios en la documentación (README, guías, etc.). Ejemplo: **docs: update usage guide**
 * **style:** Para cambios que no afectan la funcionalidad (espacios, formato, comas, etc.). Ejemplo: **style: fix indentation formatting**
 * **refactor:** Para cambios en el código que mejoran su estructura o rendimiento, pero no cambian su funcionalidad. Ejemplo: **refactor: optimize authentication flow**
 * **test:** Para añadir o modificar pruebas (tests) en el código. Ejemplo: **test: add test for user endpoint**
