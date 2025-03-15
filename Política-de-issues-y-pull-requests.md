@@ -1,6 +1,6 @@
 El grupo Eventbride se compromete a:
 * Crear una issue por cada **Feature**. El nombre de la misma será **"[FEATURE] nombre de la Feature"**.
-* Crear una issue por cada **Documento**. El nombre de la misma será **"[DOC] nombre del documento"**.
+* Crear una issue por cada **Documento**. El nombre de la misma será **"[DOC] nombre documento"**.
 * Crear una issue por cada **Bug** encontrado en la aplicación desplegada. El nombre de la misma será **"[BUG] Título descriptivo"**.
 * Crear una issue por cada **Petición de Cambio** que se quiera hacer en la aplicación. El nombre de la misma será **"[CHANGE] Título descriptivo"**.
 * Utilizar las plantillas proporcionadas para la creación de issues.
