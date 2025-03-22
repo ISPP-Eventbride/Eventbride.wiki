@@ -19,12 +19,12 @@ El grupo Eventbride se compromete a:
 
 ***
 
-* Nombrar las pull requests que integren cambios en la rama **develop** según la siguiente nomenclatura, en caso de ser una **Feature** se nombrará de la siguiente manera: **Descripción adicional - Nombre de la funcionalidad (FEATURE)**.
-* Nombrar las pull requests que integren cambios en la rama **develop** según la siguiente nomenclatura, en caso de ser un **Documento** se nombrará de la siguiente manera: **Título del documento (DOC)**.
-* Nombrar las pull requests que integren cambios en la rama **develop** según la siguiente nomenclatura, en caso de ser un **Bug** se nombrará de la siguiente manera: **Título del Bug (BUG)**.
-* Nombrar las pull requests que integren cambios en la rama **develop** según la siguiente nomenclatura, en caso de ser una **Petición de Cambio** se nombrará de la siguiente manera: **Título de la Petición de Cambio (CHANGE)**.
-* Nombrar las pull requests que integren cambios en la rama **develop** según la siguiente nomenclatura, en caso de ser una **Tarea de Marketing** se nombrará de la siguiente manera: **Título de la Tarea de Marketing (MRKTN)**.
-* Nombrar las pull requests que integren cambios en la rama **master** según la siguiente nomenclatura, en caso de ser una **Release** se nombrará de la siguiente manera: **Nombre de la entrega - Versión de la release (RELEASE)**.
-* Nombrar las pull requests que integren cambios en la rama **master** según la siguiente nomenclatura, en caso de ser un **Hotfix** se nombrará de la siguiente manera: **Título del Hotfix - Versión de la release (HOTFIX)**.
+* Nombrar las pull requests que integren cambios en la rama **develop** según la siguiente nomenclatura, en caso de ser una **Feature**: **Descripción adicional - Nombre de la funcionalidad (FEATURE)**.
+* Nombrar las pull requests que integren cambios en la rama **develop** según la siguiente nomenclatura, en caso de ser un **Documento**: **Título del documento (DOC)**.
+* Nombrar las pull requests que integren cambios en la rama **develop** según la siguiente nomenclatura, en caso de ser un **Bug**: **Título del Bug (BUG)**.
+* Nombrar las pull requests que integren cambios en la rama **develop** según la siguiente nomenclatura, en caso de ser una **Petición de Cambio**: **Título de la Petición de Cambio (CHANGE)**.
+* Nombrar las pull requests que integren cambios en la rama **develop** según la siguiente nomenclatura, en caso de ser una **Tarea de Marketing**: **Título de la Tarea de Marketing (MRKTN)**.
+* Nombrar las pull requests que integren cambios en la rama **master** según la siguiente nomenclatura, en caso de ser una **Release**: **Nombre de la entrega - Versión de la release (RELEASE)**.
+* Nombrar las pull requests que integren cambios en la rama **master** según la siguiente nomenclatura, en caso de ser un **Hotfix**: **Título del Hotfix - Versión de la release (HOTFIX)**.
 
 Todos los mensajes, nombres y descripciones deberán estar escritos preferiblemente en **inglés**, pero el **castellano** también será aceptado.
